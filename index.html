@@ -271,7 +271,7 @@ nav ul{display:none}
     <div class="fact"><b>5+ yrs</b><span>building mobile apps professionally</span></div>
     <div class="fact"><b>20+</b><span>client apps built on Dobby, from Selecta to Hermelin</span></div>
     <div class="fact"><b>30+</b><span>apps shipped to Google Play and the App Store</span></div>
-    <div class="fact"><b>2 stores</b><span>Google Play and App Store, release automated</span></div>
+    <div class="fact"><b>5M+</b><span>Play Store installs on MP3 Converter, an offline Android app</span></div>
   </div>
 </section>
 
@@ -362,20 +362,39 @@ nav ul{display:none}
   <div class="wrap">
     <div class="head">
       <h2>Experience</h2>
-      <p>Leading mobile on a product used by 20+ client brands.</p>
+      <p>5+ years across three companies, now leading mobile on a product used by 20+ client brands.</p>
     </div>
     <div class="xp">
       <div class="job">
-        <span class="when">TechScale · Current</span>
+        <span class="when">TechScale · Mar 2024 to present · Lead Mobile Engineer (Dobby) since May 2025</span>
         <h3>Senior Mobile Engineer, Mobile Team Lead</h3>
         <ul>
-          <li>Lead mobile development on Dobby, serving 20+ white-label client brands</li>
-          <li>Built the modular monorepo architecture behind all the client apps</li>
-          <li>Implemented Fastlane CI/CD for automated builds and store releases</li>
+          <li>Lead 2 developers and 3 QA engineers on Dobby, serving 20+ white-label client brands: hiring, sprint planning, architecture docs and code review</li>
+          <li>Replaced branch-per-client apps with a flavor-driven core, cutting new-client onboarding from about a week to 15 to 20 minutes</li>
+          <li>Raised crash-free sessions from below 85% to over 95%; tests on 60%+ of business logic cut client-reported bugs by roughly half</li>
+          <li>Automated releases: Bitbucket Pipelines run tests on every pull request, and GitHub Actions with Fastlane ship all 20+ client apps to both stores</li>
+          <li>Shipped a self-hosted Gemma AI assistant and Generative UI, and integrated clients' IoT coffee and vending machines</li>
+        </ul>
+      </div>
+      <div class="job">
+        <span class="when">ITGlobe · Jun 2023 to Mar 2024</span>
+        <h3>Mobile Application Developer, Native Android</h3>
+        <ul>
+          <li>Built MP3 Converter, an offline FFmpeg audio app with 5M+ Play Store installs</li>
+          <li>Shipped 3 offline-first Kotlin and Java apps with AdMob and In-App Purchases</li>
+        </ul>
+      </div>
+      <div class="job">
+        <span class="when">TechnoLyte · Jan 2022 to Jun 2023</span>
+        <h3>Mobile Application Developer</h3>
+        <ul>
+          <li>Delivered 10+ Flutter and Native Android client apps end to end, as the direct contact for international clients</li>
+          <li>Built real-time features with Agora, WebSockets and Pusher, and Stripe, Apple Pay and Google Pay payments</li>
         </ul>
       </div>
     </div>
     <div class="edu">
+      <div><b>Wavemaker Award</b><span>Techscale · Jan 2025</span></div>
       <div><b>BS Computer Science</b><span>16-year degree · University of Central Punjab and Lahore Garrison University · 2018 to 2022</span></div>
       <div><b>Sharing what I know</b><span>Answers on <a href="https://stackoverflow.com/users/17430914/afaq-awan" target="_blank" rel="noopener">Stack Overflow</a> and coding tutorials on <a href="https://www.youtube.com/@easycodingtricks" target="_blank" rel="noopener">YouTube</a></span></div>
     </div>
@@ -410,7 +429,8 @@ const apps=[
  {n:"Zoombooks",c:"#2a9d6f",k:"Android · iOS",d:"Expense tracking and bookkeeping with a receipt scanner that reads totals automatically, plus income and expense reports.",s:["Receipt scanner (OCR)","Reports"],l:[["Google Play","https://play.google.com/store/apps/details?id=co.technolyte.zoombooks&hl=en&gl=US"],["App Store","https://apps.apple.com/pk/app/zoombooks/id1602817407"]]},
  {n:"Tour Guide",c:"#0f8fb0",k:"Android · iOS",d:"Connects tourists with local guides, with vehicle booking built into the same flow.",s:["Guide booking","Vehicle booking"],l:[["Google Play","https://play.google.com/store/apps/details?id=com.technolyte.tourguide&hl=en&gl=US"],["App Store","https://apps.apple.com/pk/app/tour-guide-pakistan/id1631533463"]]},
  {n:"Sound Surprise Cam",c:"#ff3d7f",k:"App Store",d:"Records video while playing a prank sound, so you capture the other person's reaction.",s:["Camera","Audio playback","Video recording"],l:[["App Store","https://apps.apple.com/pk/app/sound-surprise-cam/id6470270945"]]},
- {n:"MP3 Converter",c:"#6b3fe0",k:"Native Android",d:"Converts video to audio and processes media files on-device.",s:["Native Android","FFmpeg"],l:[["Google Play","https://play.google.com/store/apps/details?id=mp3converter.convertvideotomp3.audioconverter"]]}
+ {n:"Doc Scanner: PDF & ID Card",c:"#1f6feb",k:"Native Android · Compose",d:"Privacy-first scanner that works fully offline: two-sided ID cards on one A4 page, PDF compression, sign, merge and lock, with on-device OCR and AI summaries.",s:["Kotlin","Jetpack Compose","On-device AI"],l:[["Google Play","https://play.google.com/store/apps/details?id=com.bmark.offlinedocscanner"]]},
+ {n:"MP3 Converter",c:"#6b3fe0",k:"Native Android",d:"Converts video to audio and processes media files on-device. 5M+ installs on Google Play.",s:["Native Android","FFmpeg"],l:[["Google Play","https://play.google.com/store/apps/details?id=mp3converter.convertvideotomp3.audioconverter"]]}
 ];
 const esc=t=>String(t).replace(/[&<>"']/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m]));
 document.getElementById("apps").innerHTML=apps.map(a=>`<article class="app">
